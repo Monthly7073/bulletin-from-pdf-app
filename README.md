@@ -1,8 +1,8 @@
-﻿# Bulletin from PDF
+# Bulletin from PDF
 
-A self-contained progressive web app (PWA) for Immaculate Conception Church, Columbus, that builds the bulletin phone page from the finished bulletin PDF. Staff use only, not for parishioners.
+A self-contained progressive web app (PWA) for churches that builds the bulletin phone page from the finished bulletin PDF. Staff use only, not for parishioners.
 
-**Current version:** 1.0
+**Current version:** 2.0
 
 ## Install
 
