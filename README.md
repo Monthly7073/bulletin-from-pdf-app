@@ -1,5 +1,7 @@
 # Bulletin from PDF
 
+> **This app has been replaced by [Digital Bulletin Creator](https://monthly7073.github.io/digital-bulletin-creator/)**, which builds the phone page from the PDF and lets you fix it, in one app. This repo is archived and no longer updated. Install the new app, then uninstall this one.
+
 A self-contained progressive web app (PWA) for churches that builds the bulletin phone page from the finished bulletin PDF. Staff use only, not for parishioners.
 
 **Current version:** 2.0
